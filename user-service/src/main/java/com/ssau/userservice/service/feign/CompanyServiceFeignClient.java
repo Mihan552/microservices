@@ -5,8 +5,8 @@ import org.springframework.web.bind.annotation.GetMapping;
 import org.springframework.web.bind.annotation.PathVariable;
 
 @FeignClient(
-        name = "company-service",
-        path = "/api/companies"  // ← Вернуть path
+        name = "company-service", //← Имя сервиса в Eureka
+        path = "/api/companies"  // ← Базовый путь API
 )
 public interface CompanyServiceFeignClient {
     @GetMapping("/exists-by-id/{companyId}")

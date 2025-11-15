@@ -78,21 +78,21 @@ Feign Client для взаимодействия с company-service
 2. Создание компании
    POST: http://localhost:8082/company/create-company
    Тело(json): {
-   "name": "IT Company",
-   "ogrn": "1234567890123",
-   "activityDescription": "IT услуги",
+   "name": "Рога и копыта",
+   "ogrn": "123456789210",
+   "activityDescription": "Скотовотческая деятельность",
    "chiefId": null
    }  
 
 3. Создание пользователя
    POST: http://localhost:8082/user/create-user 
    Тело (JSON): {
-   "name": "Иван Иванов",
-   "email": "ivan@mail.ru",
-   "login": "ivanov",
-   "password": "pass123",
+   "name": "Олег Сыров",
+   "email": "sirov@mail.ru",
+   "login": "sirov",
+   "password": "qwerty123",
    "enabled": true,
-   "companyId": 1
+   "companyId": 2
    }  
 
 4. Обновление компании с назначением руководителя
